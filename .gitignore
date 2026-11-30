@@ -35,6 +35,3 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
-# large video files (>100MB GitHub limit)
-public/videos/greensteps-showcase.mp4
-
